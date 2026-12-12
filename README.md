@@ -30,6 +30,7 @@ Hi, I'm Alyssa 👋 I'm a data consultant in insurance and risk technology with 
 | Date | What I did | Link |
 |------|------------|------|
 | [2026-12-05] | Set up repo and dev environment | [(https://github.com/ammontgomery15/ai-learning/tree/main)] |
+| [2026-12-12] | Pandas and SQL practice | [(https://github.com/ammontgomery15/ai-learning/python/insurancePractice.py)] [(https://github.com/ammontgomery15/ai-learning/sql/insurancePractice.sql)] | 
 
 ## Projects
 
