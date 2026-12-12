@@ -1,0 +1,6 @@
+Python still needs work. Python simplifies coding - no overthinking it.
+- You typically do not need to use a loop when working with pandas
+
+Strong with SQL - but work on consistency.
+Try to use CTEs more where it makes sense instead of subqueries.
+Today I learned: NOT IN () will silently fail if any of the values selected in the subquery are NULL.
